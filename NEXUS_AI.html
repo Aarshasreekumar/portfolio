@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NEXUS AI 2025 — Event Poster</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; display: flex; justify-content: center; align-items: center; min-height: 100vh; font-family: 'Inter', Arial, sans-serif; }
+  .poster-wrap { width: 680px; max-width: 100vw; }
+  svg { display: block; width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<div class="poster-wrap">
+<svg width="680" height="960" viewBox="0 0 680 960" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>NEXUS AI 2025 — AI Innovation Event Poster</title>
+  <desc>A dark-themed event poster for NEXUS AI 2025 featuring futuristic technology and innovation visuals on a black and dark blue background</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#0d2a4a"/>
+      <stop offset="100%" stop-color="#010812"/>
+    </radialGradient>
+    <radialGradient id="circleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a5fa0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#010812" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4ab0ff" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#1565c0" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#010812" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <filter id="glowFilter">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="nodeGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="posterClip">
+      <rect width="680" height="960" rx="0"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#posterClip)">
+    <!-- Background -->
+    <rect width="680" height="960" fill="url(#bgGlow)"/>
+
+    <!-- Grid lines - horizontal -->
+    <g stroke="#0d3a6e" stroke-width="0.4" opacity="0.5">
+      <line x1="0" y1="100" x2="680" y2="100"/>
+      <line x1="0" y1="200" x2="680" y2="200"/>
+      <line x1="0" y1="300" x2="680" y2="300"/>
+      <line x1="0" y1="400" x2="680" y2="400"/>
+      <line x1="0" y1="500" x2="680" y2="500"/>
+      <line x1="0" y1="600" x2="680" y2="600"/>
+      <line x1="0" y1="700" x2="680" y2="700"/>
+      <line x1="0" y1="800" x2="680" y2="800"/>
+      <line x1="0" y1="900" x2="680" y2="900"/>
+    </g>
+    <!-- Grid lines - vertical -->
+    <g stroke="#0d3a6e" stroke-width="0.4" opacity="0.5">
+      <line x1="80" y1="0" x2="80" y2="960"/>
+      <line x1="160" y1="0" x2="160" y2="960"/>
+      <line x1="240" y1="0" x2="240" y2="960"/>
+      <line x1="320" y1="0" x2="320" y2="960"/>
+      <line x1="400" y1="0" x2="400" y2="960"/>
+      <line x1="480" y1="0" x2="480" y2="960"/>
+      <line x1="560" y1="0" x2="560" y2="960"/>
+      <line x1="640" y1="0" x2="640" y2="960"/>
+    </g>
+
+    <!-- Outer ambient glow circle -->
+    <circle cx="340" cy="390" r="280" fill="url(#circleGlow)"/>
+
+    <!-- Neural network lines -->
+    <g stroke="#1a5fa0" stroke-width="0.6" opacity="0.35" fill="none">
+      <line x1="120" y1="280" x2="340" y2="390"/>
+      <line x1="560" y1="270" x2="340" y2="390"/>
+      <line x1="80" y1="440" x2="340" y2="390"/>
+      <line x1="600" y1="450" x2="340" y2="390"/>
+      <line x1="200" y1="530" x2="340" y2="390"/>
+      <line x1="480" y1="520" x2="340" y2="390"/>
+      <line x1="150" y1="350" x2="340" y2="390"/>
+      <line x1="530" y1="360" x2="340" y2="390"/>
+      <line x1="120" y1="280" x2="200" y2="530"/>
+      <line x1="120" y1="280" x2="80" y2="440"/>
+      <line x1="560" y1="270" x2="600" y2="450"/>
+      <line x1="560" y1="270" x2="480" y2="520"/>
+      <line x1="80" y1="440" x2="200" y2="530"/>
+      <line x1="600" y1="450" x2="480" y2="520"/>
+      <line x1="150" y1="350" x2="120" y2="280"/>
+      <line x1="530" y1="360" x2="560" y2="270"/>
+      <line x1="150" y1="350" x2="80" y2="440"/>
+      <line x1="530" y1="360" x2="600" y2="450"/>
+      <line x1="200" y1="530" x2="480" y2="520"/>
+    </g>
+
+    <!-- Neural nodes -->
+    <g filter="url(#nodeGlow)">
+      <circle cx="120" cy="280" r="5" fill="#1a6bbf" stroke="#4ab0ff" stroke-width="1"/>
+      <circle cx="560" cy="270" r="5" fill="#1a6bbf" stroke="#4ab0ff" stroke-width="1"/>
+      <circle cx="80" cy="440" r="4" fill="#1a6bbf" stroke="#4ab0ff" stroke-width="0.8"/>
+      <circle cx="600" cy="450" r="4" fill="#1a6bbf" stroke="#4ab0ff" stroke-width="0.8"/>
+      <circle cx="200" cy="530" r="4" fill="#1a6bbf" stroke="#4ab0ff" stroke-width="0.8"/>
+      <circle cx="480" cy="520" r="4" fill="#1a6bbf" stroke="#4ab0ff" stroke-width="0.8"/>
+      <circle cx="150" cy="350" r="3.5" fill="#1565c0" stroke="#3a9aee" stroke-width="0.8"/>
+      <circle cx="530" cy="360" r="3.5" fill="#1565c0" stroke="#3a9aee" stroke-width="0.8"/>
+    </g>
+
+    <!-- Orbit rings -->
+    <g fill="none" opacity="0.5">
+      <ellipse cx="340" cy="390" rx="155" ry="155" stroke="#1a6bbf" stroke-width="0.6" stroke-dasharray="6 4"/>
+      <ellipse cx="340" cy="390" rx="110" ry="110" stroke="#1e7fd0" stroke-width="0.8" stroke-dasharray="4 6"/>
+      <ellipse cx="340" cy="390" rx="70" ry="70" stroke="#2a96e8" stroke-width="1" stroke-dasharray="2 5"/>
+    </g>
+
+    <!-- Central orb -->
+    <circle cx="340" cy="390" r="60" fill="url(#coreGlow)" filter="url(#softBlur)"/>
+    <circle cx="340" cy="390" r="38" fill="#0d2f5e" stroke="#1e88e5" stroke-width="1.5"/>
+    <circle cx="340" cy="390" r="26" fill="#0a2040" stroke="#42a5f5" stroke-width="1"/>
+    <circle cx="340" cy="390" r="14" fill="#1a5fa0" stroke="#64b5f6" stroke-width="1"/>
+    <circle cx="333" cy="382" r="5" fill="#a8d4ff" opacity="0.55"/>
+
+    <!-- Orbit dots -->
+    <g filter="url(#nodeGlow)">
+      <circle cx="495" cy="390" r="5" fill="#42a5f5" stroke="#a8d4ff" stroke-width="0.8"/>
+      <circle cx="340" cy="245" r="4" fill="#42a5f5" stroke="#a8d4ff" stroke-width="0.8"/>
+      <circle cx="230" cy="460" r="4" fill="#1e88e5" stroke="#90caf9" stroke-width="0.8"/>
+      <circle cx="393" cy="498" r="3.5" fill="#1565c0" stroke="#64b5f6" stroke-width="0.8"/>
+    </g>
+
+    <!-- Corner circuit - top left -->
+    <g stroke="#0d4a8a" stroke-width="0.8" fill="none" opacity="0.7">
+      <polyline points="40,40 40,80 80,80"/>
+      <polyline points="40,55 60,55 60,80"/>
+      <rect x="40" y="40" width="5" height="5" fill="#1a6bbf" stroke="none"/>
+    </g>
+    <!-- Corner circuit - top right -->
+    <g stroke="#0d4a8a" stroke-width="0.8" fill="none" opacity="0.7">
+      <polyline points="640,40 640,80 600,80"/>
+      <polyline points="640,55 620,55 620,80"/>
+      <rect x="635" y="40" width="5" height="5" fill="#1a6bbf" stroke="none"/>
+    </g>
+    <!-- Corner circuit - bottom left -->
+    <g stroke="#0d4a8a" stroke-width="0.8" fill="none" opacity="0.7">
+      <polyline points="40,920 40,880 80,880"/>
+      <polyline points="40,905 60,905 60,880"/>
+      <rect x="40" y="915" width="5" height="5" fill="#1a6bbf" stroke="none"/>
+    </g>
+    <!-- Corner circuit - bottom right -->
+    <g stroke="#0d4a8a" stroke-width="0.8" fill="none" opacity="0.7">
+      <polyline points="640,920 640,880 600,880"/>
+      <polyline points="640,905 620,905 620,880"/>
+      <rect x="635" y="915" width="5" height="5" fill="#1a6bbf" stroke="none"/>
+    </g>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="680" height="3" fill="#1565c0" opacity="0.8"/>
+    <rect x="0" y="3" width="680" height="1" fill="#42a5f5" opacity="0.4"/>
+
+    <!-- Eyebrow label -->
+    <text x="340" y="85" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="600" letter-spacing="5" fill="#42a5f5" opacity="0.9">INTERNATIONAL SUMMIT ON ARTIFICIAL INTELLIGENCE</text>
+
+    <!-- Eyebrow divider -->
+    <line x1="240" y1="96" x2="440" y2="96" stroke="#1e88e5" stroke-width="0.6" opacity="0.5"/>
+    <rect x="335" y="93" width="10" height="6" fill="#1e88e5" opacity="0.7" rx="1"/>
+
+    <!-- NEXUS headline -->
+    <text x="340" y="160" text-anchor="middle" font-family="'Inter','Arial Black',sans-serif" font-size="96" font-weight="900" letter-spacing="14" fill="#ffffff" opacity="0.97">NEXUS</text>
+    <text x="340" y="160" text-anchor="middle" font-family="'Inter','Arial Black',sans-serif" font-size="96" font-weight="900" letter-spacing="14" fill="none" stroke="#4ab0ff" stroke-width="0.5" opacity="0.6">NEXUS</text>
+
+    <!-- AI 2025 -->
+    <text x="340" y="210" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="32" font-weight="300" letter-spacing="18" fill="#64b5f6" opacity="0.95">AI  2025</text>
+
+    <line x1="120" y1="228" x2="560" y2="228" stroke="#1565c0" stroke-width="0.6" opacity="0.6"/>
+
+    <!-- Tagline -->
+    <text x="340" y="265" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="15" font-weight="400" letter-spacing="2" fill="#90caf9" opacity="0.85">WHERE INTELLIGENCE SHAPES TOMORROW</text>
+
+    <!-- Neural core label -->
+    <text x="340" y="540" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="10" font-weight="600" letter-spacing="3" fill="#42a5f5" opacity="0.7">NEURAL CORE</text>
+
+    <!-- Concept pills -->
+    <rect x="52" y="585" width="148" height="28" rx="14" fill="#0a2040" stroke="#1e88e5" stroke-width="0.8" opacity="0.9"/>
+    <text x="126" y="604" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="500" letter-spacing="1.5" fill="#64b5f6">MACHINE LEARNING</text>
+
+    <rect x="216" y="575" width="120" height="28" rx="14" fill="#0a2040" stroke="#1e88e5" stroke-width="0.8" opacity="0.9"/>
+    <text x="276" y="594" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="500" letter-spacing="1.5" fill="#64b5f6">GENERATIVE AI</text>
+
+    <rect x="352" y="575" width="116" height="28" rx="14" fill="#0a2040" stroke="#1e88e5" stroke-width="0.8" opacity="0.9"/>
+    <text x="410" y="594" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="500" letter-spacing="1.5" fill="#64b5f6">DEEP LEARNING</text>
+
+    <rect x="484" y="585" width="110" height="28" rx="14" fill="#0a2040" stroke="#1e88e5" stroke-width="0.8" opacity="0.9"/>
+    <text x="539" y="604" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="500" letter-spacing="1.5" fill="#64b5f6">FUTURE TECH</text>
+
+    <!-- Divider -->
+    <line x1="80" y1="635" x2="600" y2="635" stroke="#0d3a6e" stroke-width="0.6" opacity="0.7"/>
+
+    <!-- Central idea -->
+    <text x="340" y="675" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="13" font-weight="400" letter-spacing="0.5" fill="#90caf9" opacity="0.8">THE CENTRAL IDEA</text>
+    <line x1="270" y1="682" x2="410" y2="682" stroke="#1565c0" stroke-width="0.5" opacity="0.5"/>
+
+    <text x="340" y="710" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="400" fill="#cde4ff" opacity="0.92" font-style="italic">"Bridging human creativity with machine</text>
+    <text x="340" y="733" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="400" fill="#cde4ff" opacity="0.92" font-style="italic">intelligence to build the world of tomorrow."</text>
+
+    <!-- Three pillars -->
+    <rect x="80" y="760" width="148" height="80" rx="6" fill="#050f1f" stroke="#1565c0" stroke-width="0.8"/>
+    <line x1="80" y1="760" x2="80" y2="840" stroke="#1e88e5" stroke-width="2.5" opacity="0.8"/>
+    <text x="154" y="790" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#42a5f5">INNOVATE</text>
+    <text x="154" y="810" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="10" fill="#5a8db8">Redefine what</text>
+    <text x="154" y="826" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="10" fill="#5a8db8">AI can achieve</text>
+
+    <rect x="266" y="760" width="148" height="80" rx="6" fill="#050f1f" stroke="#1565c0" stroke-width="0.8"/>
+    <line x1="266" y1="760" x2="266" y2="840" stroke="#1e88e5" stroke-width="2.5" opacity="0.8"/>
+    <text x="340" y="790" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#42a5f5">CONNECT</text>
+    <text x="340" y="810" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="10" fill="#5a8db8">Global minds,</text>
+    <text x="340" y="826" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="10" fill="#5a8db8">one vision</text>
+
+    <rect x="452" y="760" width="148" height="80" rx="6" fill="#050f1f" stroke="#1565c0" stroke-width="0.8"/>
+    <line x1="452" y1="760" x2="452" y2="840" stroke="#1e88e5" stroke-width="2.5" opacity="0.8"/>
+    <text x="526" y="790" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#42a5f5">TRANSFORM</text>
+    <text x="526" y="810" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="10" fill="#5a8db8">Shape industries</text>
+    <text x="526" y="826" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="10" fill="#5a8db8">for the next era</text>
+
+    <!-- Bottom divider -->
+    <line x1="80" y1="862" x2="600" y2="862" stroke="#0d3a6e" stroke-width="0.6" opacity="0.7"/>
+
+    <!-- Date & Venue -->
+    <text x="180" y="893" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" letter-spacing="2" font-weight="600" fill="#42a5f5">OCTOBER  14–16, 2025</text>
+    <line x1="298" y1="882" x2="298" y2="905" stroke="#1565c0" stroke-width="0.6" opacity="0.6"/>
+    <text x="420" y="893" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" letter-spacing="2" font-weight="600" fill="#42a5f5">SINGAPORE EXPO CENTRE</text>
+
+    <!-- CTA button -->
+    <rect x="254" y="913" width="172" height="30" rx="15" fill="none" stroke="#1e88e5" stroke-width="1"/>
+    <rect x="256" y="915" width="168" height="26" rx="13" fill="#0d2a4a" opacity="0.7"/>
+    <text x="340" y="933" text-anchor="middle" font-family="'Inter','Arial',sans-serif" font-size="11" font-weight="600" letter-spacing="3" fill="#90caf9">REGISTER NOW</text>
+
+    <!-- Bottom accent bar -->
+    <rect x="0" y="957" width="680" height="3" fill="#1565c0" opacity="0.8"/>
+  </g>
+</svg>
+</div>
+</body>
+</html>
